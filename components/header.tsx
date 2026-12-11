@@ -8,6 +8,7 @@ import { Brand } from "@/components/brand";
 const links = [
   { href: "/servicos", label: "Serviços" },
   { href: "/servicos/naval", label: "Sector naval" },
+  { href: "/servicos/grupos-geradores", label: "Grupos geradores" },
   { href: "/sobre", label: "A empresa" },
   { href: "/contactos", label: "Contactos" },
 ];
